@@ -125,8 +125,10 @@ def main():
         print("::warning::Secret IG_ACCESS_TOKEN ainda não configurado; nada foi publicado.")
         return
     ig = os.environ.get("IG_USER_ID")
-    if not ig and not simular:
-        ig = chamar("GET", "me", {"fields": "user_id,username", "access_token": token})["user_id"]
+    if not simular:
+        eu = chamar("GET", "me", {"fields": "user_id,username", "access_token": token})
+        ig = ig or eu["user_id"]
+        print(f"Conta conectada: @{eu.get('username')} (id {ig})")
 
     mudou = False
     for arq in sorted((RAIZ / "fila").glob("*/post.json")):
