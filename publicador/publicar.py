@@ -122,7 +122,8 @@ def main():
     agora = datetime.now(FUSO)
     token = os.environ.get("IG_ACCESS_TOKEN")
     if not token and not simular:
-        sys.exit("Falta o secret IG_ACCESS_TOKEN.")
+        print("::warning::Secret IG_ACCESS_TOKEN ainda não configurado; nada foi publicado.")
+        return
     ig = os.environ.get("IG_USER_ID")
     if not ig and not simular:
         ig = chamar("GET", "me", {"fields": "user_id,username", "access_token": token})["user_id"]
