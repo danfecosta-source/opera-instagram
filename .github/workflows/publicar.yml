@@ -1,0 +1,39 @@
+name: Publicar no Instagram
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # a cada 15 minutos (o GitHub pode atrasar alguns minutos)
+  workflow_dispatch: {}       # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-instagram   # nunca roda duas vezes ao mesmo tempo (evita post duplicado)
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Publicar posts que chegaram no horário
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          BRANCH: ${{ github.ref_name }}
+        run: python publicador/publicar.py
+
+      - name: Salvar o resultado na fila
+        run: |
+          git config user.name "opera-publicador"
+          git config user.email "opera-publicador@users.noreply.github.com"
+          git add fila
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publicador: atualiza status da fila"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

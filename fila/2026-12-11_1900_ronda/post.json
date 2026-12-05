@@ -1,0 +1,39 @@
+{
+  "publicar_em": "2026-12-11T19:00:00-03:00",
+  "tipo": "carrossel",
+  "status": "agendado",
+  "legenda": "Síndico, você sabe se a ronda de ontem foi feita? 🏢\n\nCom o Opera Ronda, o funcionário bate o ponto com GPS e selfie, lê o QR Code de cada ambiente e segue o checklist de limpeza. O supervisor acompanha em tempo real e a administração recebe o relatório pronto.\n\n📲 Chame no WhatsApp (11) 99223-6471.\n\n#condominio #sindico #facilities #gestaodecondominios #seguranca #osasco",
+  "arte": {
+    "slides": [
+      {
+        "modelo": "capa",
+        "eyebrow": "Condomínios e facilities",
+        "titulo": "Síndico, a ronda de ontem foi feita?",
+        "destaque": "ronda",
+        "subtitulo": "Com o Opera Ronda você tem a prova de cada serviço."
+      },
+      {
+        "modelo": "lista",
+        "eyebrow": "Opera Ronda",
+        "titulo": "Cada serviço comprovado",
+        "destaque": "comprovado",
+        "itens": [
+          "Ponto com GPS e selfie",
+          "QR Code em cada ambiente",
+          "Limpeza com checklist",
+          "Relatório pronto para a diretoria"
+        ]
+      },
+      {
+        "modelo": "cta",
+        "titulo": "Peça uma demonstração",
+        "destaque": "demonstração"
+      }
+    ]
+  },
+  "arquivos": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg"
+  ]
+}

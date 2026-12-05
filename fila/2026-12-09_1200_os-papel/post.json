@@ -1,0 +1,38 @@
+{
+  "publicar_em": "2026-12-09T12:00:00-03:00",
+  "tipo": "carrossel",
+  "status": "agendado",
+  "legenda": "Ordem de serviço no papel x no celular 📄➡️📱\n\nNo papel, a OS se perde, ninguém sabe quem atendeu e o histórico da máquina não existe.\n\nNo Opera ERP, a OS é aberta com foto, o técnico recebe na hora e as horas e peças ficam registradas. No fim do mês, você sabe qual máquina mais para e quanto ela custa.\n\n📲 Peça uma demonstração: (11) 99223-6471\n\n#manutencaoindustrial #gestaodamanutencao #pcm #industria #sistemaweb #osasco",
+  "arte": {
+    "slides": [
+      {
+        "modelo": "problema",
+        "tema": "escuro",
+        "titulo": "Ordem de serviço no papel",
+        "texto": "Some no meio do caminho, ninguém sabe quem fez nem quanto tempo levou."
+      },
+      {
+        "modelo": "lista",
+        "eyebrow": "Com o Opera ERP",
+        "titulo": "A mesma OS no celular",
+        "destaque": "celular",
+        "itens": [
+          "Abertura com foto do problema",
+          "Técnico recebe na hora",
+          "Horas e peças registradas",
+          "Histórico de cada máquina"
+        ]
+      },
+      {
+        "modelo": "cta",
+        "titulo": "Quer ver na sua manutenção?",
+        "destaque": "manutenção?"
+      }
+    ]
+  },
+  "arquivos": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg"
+  ]
+}

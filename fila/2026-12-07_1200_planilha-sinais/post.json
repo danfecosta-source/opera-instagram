@@ -1,0 +1,62 @@
+{
+  "publicar_em": "2026-12-07T12:00:00-03:00",
+  "tipo": "carrossel",
+  "status": "agendado",
+  "legenda": "5 sinais de que sua empresa já precisa de um sistema 👇\n\nSe você marcou 2 ou mais, a planilha já está custando caro: tempo da equipe, retrabalho e decisões tomadas no escuro.\n\nA Opera Sistema desenvolve sistemas web sob medida, no computador e no celular, para indústria, condomínios e restaurantes.\n\n📲 Chame no WhatsApp (11) 99223-6471 e peça uma demonstração.\n\n#gestaoempresarial #sistemaweb #planilha #produtividade #industria #osasco",
+  "arte": {
+    "slides": [
+      {
+        "modelo": "capa",
+        "tema": "escuro",
+        "eyebrow": "Gestão",
+        "titulo": "5 sinais de que sua empresa já precisa de um sistema",
+        "destaque": "precisa sistema"
+      },
+      {
+        "modelo": "numero",
+        "numero": 1,
+        "titulo": "A informação mora em várias planilhas",
+        "texto": "Cada setor tem a sua versão, e ninguém sabe qual é a certa."
+      },
+      {
+        "modelo": "numero",
+        "numero": 2,
+        "titulo": "Ordem de serviço ainda é no papel",
+        "texto": "O papel some, molha e não avisa ninguém que a máquina parou."
+      },
+      {
+        "modelo": "numero",
+        "numero": 3,
+        "titulo": "O gestor descobre o problema tarde demais",
+        "texto": "Sem painel, o atraso só aparece quando o cliente reclama."
+      },
+      {
+        "modelo": "numero",
+        "numero": 4,
+        "titulo": "Fechar o mês leva dias",
+        "texto": "Juntar números de vários lugares toma o tempo da equipe."
+      },
+      {
+        "modelo": "numero",
+        "numero": 5,
+        "titulo": "Tudo depende de uma pessoa",
+        "texto": "Se ela sai de férias, a operação trava."
+      },
+      {
+        "modelo": "cta",
+        "titulo": "Reconheceu algum desses sinais?",
+        "destaque": "sinais?",
+        "texto": "A Opera Sistema cria o sistema do jeito que sua empresa opera."
+      }
+    ]
+  },
+  "arquivos": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ]
+}
